@@ -13,6 +13,7 @@
 </p>
 
 ## 🔥News
+- *2026-12-14* — We released [UGMathBench v1.1](https://huggingface.co/datasets/UGMathBench/ugmathbench/tree/v1.1) with corrections to 122 variants of 42 problems across eight subjects. We restored missing blanks and subquestions, converted two interactive exercises to standalone text, and corrected multiple-choice answers and options. Problem IDs and order are unchanged. Thanks to [@nadeaujonny](https://github.com/YangLabHKUST/UGMathBench/issues/1) for the detailed audit. For earlier experiments, the [previous revision](https://huggingface.co/datasets/UGMathBench/ugmathbench/tree/8ab16f0c131a9b3b52195e64175cb5a8f3881bbf) remains available.
 - *2025-05-16*: We have established a partnership with the [AGI-Eval](https://agi-eval.cn/evaluation/detail?id=61) platform.
 - *2025-02-19*: We have released our evaluation codes based on the rule-based method and the hybrid method.
 - *2025-02-07*: We have released the UGMathBench dataset on Huggingface.
